@@ -1,0 +1,12 @@
+scripts/Tags-To-Sheets/
+
+# OS
+.DS_Store
+
+# editor
+*.swp
+.vscode/
+
+# build output
+bin/
+dist/
